@@ -2,20 +2,20 @@
 
 A containerized, production-ready movie recommendation engine built with Python, FastAPI, and Docker. This project implements multiple filtering techniques and handles the user cold-start problem using the MovieLens 100k dataset.
 
-## 🚀 Features
+##  Features
 - **Hybrid Recommendation Engine**: Implements SVD (Matrix Factorization), User-Based CF, Item-Based CF, and Content-Based Filtering.
 - **Automated Pipeline**: Single-command execution for data preprocessing, model training, and evaluation.
 - **RESTful API**: Fast and scalable endpoints for serving recommendations.
 - **Cold-Start Logic**: Automatically serves popularity-based recommendations for unknown users.
 - **Dockerized**: Fully containerized environment ensuring "it works on my machine" works everywhere.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - **Language**: Python 3.9
 - **Framework**: FastAPI / Uvicorn
 - **ML Libraries**: Surprise (SVD/k-NN), Scikit-Learn, Pandas, NumPy
 - **DevOps**: Docker & Docker Compose
 
-## 📁 Project Structure
+##  Project Structure
 ```text
 / (repository root)
 ├── data/              # Raw MovieLens data & processed_movies.csv
@@ -26,6 +26,7 @@ A containerized, production-ready movie recommendation engine built with Python,
 ├── .env.example       # Template for environment variables
 ├── requirements.txt   # Project dependencies
 └── README.md          # Project documentation
+'''
 ## Quick Start
 1. Prerequisites
 Docker Desktop installed and running.
