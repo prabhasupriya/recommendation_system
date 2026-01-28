@@ -26,7 +26,7 @@ A containerized, production-ready movie recommendation engine built with Python,
 ├── .env.example       # Template for environment variables
 ├── requirements.txt   # Project dependencies
 └── README.md          # Project documentation
-'''
+```
 ## Quick Start
 1. Prerequisites
 Docker Desktop installed and running.
