@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy<2.0.0
+scikit-learn
+scipy
+scikit-surprise==1.1.4
+requests
+python-dotenv

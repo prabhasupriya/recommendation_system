@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "${API_PORT:-8000}:8000"
+    env_file:
+      - .env
+    # Bridging your local 'output' folder to the container's '/app/output'
+    volumes:
+      - ./output:/app/output
+      - ./data:/app/data
+    # This command: 
+    # 1. Sets the Python Path so 'src' modules are found
+    # 2. Runs the main training script to generate the 5 CSV/JSON files
+    # 3. Starts the Uvicorn server for the API
+    command: >
+      sh -c "export PYTHONPATH=$PYTHONPATH:/app/src && 
+             python src/main.py && 
+             uvicorn api:app --app-dir src --host 0.0.0.0 --port 8000"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
